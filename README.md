@@ -21,12 +21,12 @@ A serious game for learning, delivered within a 5-month internship (Sep 2022 to 
 
 ## Tech
 
-Engine: Unity3D
-Language: C#
-Tools: Unity UI, Git, GitHub, Trello
-Team: Team of 3 interns
-Duration: 5 months (Sep 2022 to Jan 2023)
-Client: The Logistics Institute – Asia Pacific (TLI-AP)
+- Engine: Unity3D
+- Language: C#
+- Tools: Unity UI, Git, GitHub, Trello
+- Team: Team of 3 interns
+- Duration: 5 months (Sep 2022 to Jan 2023)
+- Client: The Logistics Institute – Asia Pacific (TLI-AP)
 
 ## Case study
 
